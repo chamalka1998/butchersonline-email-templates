@@ -144,18 +144,38 @@
       .btn-link {
         display: inline-block;
         width: 100%;
-        padding: 10px 14px;
+        padding: 10px 10px;
         background: #4a120e;
         color: #ffffff;
         border-radius: 6px;
         text-decoration: none;
-        font-size: 13px;
+        font-size: 12.5px;
         font-weight: 600;
         text-align: center;
-        transition: background 0.2s ease;
+        transition:
+          background 0.2s ease,
+          opacity 0.2s ease;
       }
       .btn-link:hover {
         background: #2b0a08;
+      }
+      .btn-link.btn-fr {
+        background: #732318;
+      }
+      .btn-link.btn-fr:hover {
+        background: #4a120e;
+      }
+      .btn-link.btn-full {
+        grid-column: 1 / -1;
+      }
+      .btn-link.is-empty {
+        opacity: 0.32;
+        filter: grayscale(75%);
+        pointer-events: none;
+        cursor: not-allowed;
+      }
+      .btn-link.is-empty:hover {
+        background: #4a120e;
       }
 
       .variant-links {
@@ -180,8 +200,8 @@
         <h1>🥩 ButchersOnline.ca — Email Outreach Campaign</h1>
         <p class="subtitle">
           Complete segment-by-segment review dashboard outlining 3 targeted
-          email phases with 5 template variants each for craft butcher shops
-          across Canada.
+          email phases with English &amp; French (Quebec) template variants for
+          craft butcher shops across Canada.
         </p>
       </header>
 
@@ -202,11 +222,15 @@
                 search online but can't find them.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-1/segment-a/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-1/segment-a/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-1/segment-a/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-1/segment-a/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-1/segment-a/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-1/segment-a/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-a/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-1/segment-a/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-a/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-1/segment-a/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-a/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-1/segment-a/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-a/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-1/segment-a/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
 
@@ -221,11 +245,15 @@
                 online and how easy it is.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-2/segment-a/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-2/segment-a/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-2/segment-a/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-2/segment-a/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-2/segment-a/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-2/segment-a/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-a/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-2/segment-a/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-a/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-2/segment-a/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-a/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-2/segment-a/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-a/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-2/segment-a/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
 
@@ -240,11 +268,15 @@
                 10–15 min introductory call.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-3/segment-a/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-3/segment-a/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-3/segment-a/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-3/segment-a/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-3/segment-a/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-3/segment-a/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-a/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-3/segment-a/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-a/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-3/segment-a/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-a/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-3/segment-a/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-a/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-3/segment-a/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
           </div>
@@ -266,11 +298,15 @@
                 customers order directly online.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-1/segment-b/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-1/segment-b/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-1/segment-b/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-1/segment-b/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-1/segment-b/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-1/segment-b/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-b/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-1/segment-b/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-b/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-1/segment-b/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-b/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-1/segment-b/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-b/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-1/segment-b/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
 
@@ -285,11 +321,15 @@
                 existing shop website.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-2/segment-b/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-2/segment-b/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-2/segment-b/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-2/segment-b/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-2/segment-b/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-2/segment-b/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-b/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-2/segment-b/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-b/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-2/segment-b/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-b/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-2/segment-b/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-b/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-2/segment-b/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
 
@@ -304,11 +344,15 @@
                 and repeat sales.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-3/segment-b/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-3/segment-b/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-3/segment-b/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-3/segment-b/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-3/segment-b/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-3/segment-b/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-b/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-3/segment-b/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-b/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-3/segment-b/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-b/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-3/segment-b/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-b/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-3/segment-b/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
           </div>
@@ -330,11 +374,15 @@
                 promote direct customer relationships.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-1/segment-c/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-1/segment-c/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-1/segment-c/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-1/segment-c/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-1/segment-c/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-1/segment-c/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-c/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-1/segment-c/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-c/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-1/segment-c/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-c/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-1/segment-c/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-1/segment-c/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-1/segment-c/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
 
@@ -349,11 +397,15 @@
                 fees, branding, and owned customer data.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-2/segment-c/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-2/segment-c/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-2/segment-c/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-2/segment-c/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-2/segment-c/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-2/segment-c/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-c/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-2/segment-c/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-c/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-2/segment-c/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-c/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-2/segment-c/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-2/segment-c/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-2/segment-c/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
 
@@ -368,11 +420,15 @@
                 third-party fees and building loyalty.
               </div>
               <div class="variant-links">
-                <a class="btn-link" href="email-3/segment-c/template-v1.html" target="_blank" rel="noopener">📄 Preview V1</a>
-                <a class="btn-link" href="email-3/segment-c/template-v2.html" target="_blank" rel="noopener">📄 Preview V2</a>
-                <a class="btn-link" href="email-3/segment-c/template-v3.html" target="_blank" rel="noopener">📄 Preview V3</a>
-                <a class="btn-link" href="email-3/segment-c/template-v4.html" target="_blank" rel="noopener">📄 Preview V4</a>
-                <a class="btn-link" href="email-3/segment-c/template-v5.html" target="_blank" rel="noopener">📄 Preview V5</a>
+                <a class="btn-link" href="email-3/segment-c/template-v1.html" target="_blank" rel="noopener">📄 V1 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-c/template-v1-FR.html" target="_blank" rel="noopener">📄 V1 (FR)</a>
+                <a class="btn-link" href="email-3/segment-c/template-v2.html" target="_blank" rel="noopener">📄 V2 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-c/template-v2-FR.html" target="_blank" rel="noopener">📄 V2 (FR)</a>
+                <a class="btn-link" href="email-3/segment-c/template-v3.html" target="_blank" rel="noopener">📄 V3 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-c/template-v3-FR.html" target="_blank" rel="noopener">📄 V3 (FR)</a>
+                <a class="btn-link" href="email-3/segment-c/template-v4.html" target="_blank" rel="noopener">📄 V4 (EN)</a>
+                <a class="btn-link btn-fr" href="email-3/segment-c/template-v4-FR.html" target="_blank" rel="noopener">📄 V4 (FR)</a>
+                <a class="btn-link btn-full is-empty" href="email-3/segment-c/template-v5.html" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" title="Template file is empty">📄 V5 (EN) — Empty</a>
               </div>
             </div>
           </div>
@@ -384,5 +440,31 @@
         Dashboard
       </footer>
     </div>
+
+    <script>
+      // When served over HTTP/HTTPS, dynamically verify whether any linked template is empty and fade it out.
+      (function () {
+        if (!window.location.protocol.startsWith("http")) return;
+        document.querySelectorAll(".variant-links a.btn-link").forEach(function (link) {
+          fetch(link.getAttribute("href"))
+            .then(function (res) {
+              if (!res.ok) return "";
+              return res.text();
+            })
+            .then(function (txt) {
+              var isEmpty = !txt || txt.trim().length === 0;
+              link.classList.toggle("is-empty", isEmpty);
+              if (isEmpty) {
+                link.setAttribute("aria-disabled", "true");
+                link.setAttribute("tabindex", "-1");
+              } else {
+                link.removeAttribute("aria-disabled");
+                link.removeAttribute("tabindex");
+              }
+            })
+            .catch(function () {});
+        });
+      })();
+    </script>
   </body>
 </html>
